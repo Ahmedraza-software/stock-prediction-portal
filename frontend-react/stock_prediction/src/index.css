@@ -1,0 +1,12 @@
+/* style.css */
+@font-face {
+    font-family: 'Myfont';
+    src: url("/font.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+.text {
+    font-size: 48px;
+    font-family: "Myfont", sans-serif;
+}

@@ -1,0 +1,57 @@
+body {
+    background-color: #212d42;
+    color: #ffffff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Custom font for headings */
+@font-face {
+    font-family: 'Myfont';
+    src: url("/font.ttf") format("truetype");
+    font-weight: 200;
+}
+
+/* Heading text using custom font */
+.text {
+    font-size: 28px;
+    font-family: "Myfont", sans-serif;
+}
+
+/* Paragraph text using readable font */
+.text-paragraph {
+    font-size: 16px;
+    font-family: 'Verdana', 'Geneva', sans-serif;
+    line-height: 1.6;
+    color: #f8f9fa; /* slightly brighter for dark bg */
+}
+
+
+.text-paragraph-small {
+    font-size: 10px;
+    font-family: 'Verdana', 'Geneva', sans-serif;
+    line-height: 1.6;
+    color: #f8f9fa; /* slightly brighter for dark bg */
+}
+
+/* Small text if needed */
+.text-small {
+    font-size: 12px;
+    font-family: "Myfont", sans-serif;
+}
+.bg-light-dark{
+    background-color: #2a3755;
+}
+
+#root{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container{
+    flex: 1;
+}
+
+.mt-7 {
+  margin-top: 7rem; /* adjust the value as needed */
+}
